@@ -6,9 +6,7 @@ window.addEventListener("load", function() {
   video.autoplay = false;
   video.loop = false;
  
-  const volumeDisplay = document.querySelector("#volume");
   const slider = document.querySelector("#slider");
-  volumeDisplay.textContent = video.volume * 100 + "%";
   slider.setAttribute("aria-valuetext", video.volume * 100 + "%");
 
   document.querySelector("#play").setAttribute("aria-pressed", "false");
